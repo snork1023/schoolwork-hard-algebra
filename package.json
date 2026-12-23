@@ -96,7 +96,7 @@
     "vite": "^8.4.4"
   },
   "overrides": {
-    "postcss-selector-parser": "^7.1.6",
+    "postcss-selector-parser": "^7.2.1",
     "minimatch": "^11.0.1"
   },
   "allowScripts": {
